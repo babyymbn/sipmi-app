@@ -1,0 +1,27 @@
+### Register New User
+POST http://localhost:5000/api/v1/auth/register
+Content-Type: application/json
+
+{
+    "username": "adminuser",
+    "email": "admin@example.com",
+    "password": "123456",
+    "role": "admin"
+}
+### Login User
+POST http://localhost:5000/api/v1/auth/login
+Content-Type: application/json
+
+{
+    "username": "adminuser",
+    "password": "password123"
+}
+### FINAL DIAGNOSIS - Upload New Document
+POST http://localhost:5000/api/v1/documents/upload
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4NGFlMTc0MzE1MmExMzM2OTk2ZmRkMCIsInJvbGUiOiJhZG1pbiIsInVzZXJuYW1lIjoiYWRtaW51c2VyIiwiaWF0IjoxNzQ5NzgzOTkwLCJleHAiOjE3NDk3ODc1OTB9._HIcVdVrct-F4o2cZ_34mPo_dfFkQ0QulwJ0-LmCz1s
+Content-Type: multipart/form-data
+
+document: @C:\Users\Asus\Documents\contoh_dokumen_sipmi.pdf
+title: Dokumen Uji Final
+description: Dokumen pengujian akhir untuk SIPMI.
+category: Visi, Misi, Tujuan, Strategi 
